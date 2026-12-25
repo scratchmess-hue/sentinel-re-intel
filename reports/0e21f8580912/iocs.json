@@ -1,0 +1,35 @@
+{
+  "sha256": "0e21f85809123aacf5fb0cf20e628cb02b14d2536298237f98a501d5fd16b373",
+  "sha1": "fed3575c7840f916f11197d9df11f6822041c74d",
+  "md5": "22154b113327f1c3a399d4cb19610a6f",
+  "imphash": "be2c3036d981fa5ac54d71ba4ce15c7d",
+  "file_name": "stux3.dll",
+  "yara_tag": "StuxNet_Malware_1",
+  "high_signal_strings": [
+    {
+      "tag": "NTDLL_SYS",
+      "value": "NTDLL.DLL",
+      "address": "0x10005370"
+    },
+    {
+      "tag": "LNK_SPREAD",
+      "value": ".LNK",
+      "address": "0x10005384"
+    },
+    {
+      "tag": "NTDLL_SYS",
+      "value": "KERNEL32.DLL",
+      "address": "0x100053b8"
+    },
+    {
+      "tag": "LNK_SPREAD",
+      "value": "Copy of Shortcut to.lnk",
+      "address": "0x1000558c"
+    },
+    {
+      "tag": "NTDLL_SYS",
+      "value": "KERNEL32.dll",
+      "address": "0x10005a44"
+    }
+  ]
+}

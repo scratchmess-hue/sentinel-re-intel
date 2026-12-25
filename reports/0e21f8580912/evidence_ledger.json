@@ -1,0 +1,349 @@
+[
+  {
+    "id": "E-001",
+    "category": "hash_sha256",
+    "summary": "Sample SHA-256: 0e21f85809123aacf5fb0cf20e628cb02b14d2536298237f98a501d5fd16b373",
+    "value": "0e21f85809123aacf5fb0cf20e628cb02b14d2536298237f98a501d5fd16b373",
+    "address": null,
+    "source": "hashlib"
+  },
+  {
+    "id": "E-002",
+    "category": "hash_sha1",
+    "summary": "Sample SHA-1: fed3575c7840f916f11197d9df11f6822041c74d",
+    "value": "fed3575c7840f916f11197d9df11f6822041c74d",
+    "address": null,
+    "source": "hashlib"
+  },
+  {
+    "id": "E-003",
+    "category": "hash_md5",
+    "summary": "Sample MD5: 22154b113327f1c3a399d4cb19610a6f",
+    "value": "22154b113327f1c3a399d4cb19610a6f",
+    "address": null,
+    "source": "hashlib"
+  },
+  {
+    "id": "E-004",
+    "category": "imphash",
+    "summary": "PE Import Hash (imphash): be2c3036d981fa5ac54d71ba4ce15c7d",
+    "value": "be2c3036d981fa5ac54d71ba4ce15c7d",
+    "address": null,
+    "source": "pefile"
+  },
+  {
+    "id": "E-005",
+    "category": "pe_header",
+    "summary": "Architecture PE32 (DLL), machine IMAGE_FILE_MACHINE_I386, size 25720 bytes, compile timestamp 2010-02-03T06:32:00Z",
+    "value": {
+      "pe_type": "PE32 (DLL)",
+      "machine": "IMAGE_FILE_MACHINE_I386",
+      "compile_timestamp": "2010-02-03T06:32:00Z"
+    },
+    "address": null,
+    "source": "pefile"
+  },
+  {
+    "id": "E-006",
+    "category": "rich_header",
+    "summary": "Rich Header MD5 hash: 370af95f6006652e7bbe7674e815e86d",
+    "value": "370af95f6006652e7bbe7674e815e86d",
+    "address": null,
+    "source": "pefile"
+  },
+  {
+    "id": "E-007",
+    "category": "authenticode",
+    "summary": "Authenticode directory present=True (Security Directory present at offset 0x4a00 (6776 bytes); cert blob references Realtek; cert blob references VeriSign)",
+    "value": {
+      "present": true,
+      "note": "Security Directory present at offset 0x4a00 (6776 bytes); cert blob references Realtek; cert blob references VeriSign"
+    },
+    "address": null,
+    "source": "pefile"
+  },
+  {
+    "id": "E-008",
+    "category": "pe_section",
+    "summary": "Section .text at 0x10001000: vsize=13009, rsize=13312, entropy=6.2651",
+    "value": {
+      "name": ".text",
+      "virtual_address": "0x10001000",
+      "virtual_size": 13009,
+      "raw_size": 13312,
+      "entropy": 6.2651,
+      "characteristics": "0x60000020",
+      "is_rwx": false,
+      "is_anomalous": false
+    },
+    "address": "0x10001000",
+    "source": "pefile"
+  },
+  {
+    "id": "E-009",
+    "category": "pe_section",
+    "summary": "Section .rdata at 0x10005000: vsize=2954, rsize=3072, entropy=5.016",
+    "value": {
+      "name": ".rdata",
+      "virtual_address": "0x10005000",
+      "virtual_size": 2954,
+      "raw_size": 3072,
+      "entropy": 5.016,
+      "characteristics": "0x40000040",
+      "is_rwx": false,
+      "is_anomalous": false
+    },
+    "address": "0x10005000",
+    "source": "pefile"
+  },
+  {
+    "id": "E-010",
+    "category": "pe_section",
+    "summary": "Section .data at 0x10006000: vsize=400, rsize=512, entropy=0.1677",
+    "value": {
+      "name": ".data",
+      "virtual_address": "0x10006000",
+      "virtual_size": 400,
+      "raw_size": 512,
+      "entropy": 0.1677,
+      "characteristics": "0xc0000040",
+      "is_rwx": false,
+      "is_anomalous": false
+    },
+    "address": "0x10006000",
+    "source": "pefile"
+  },
+  {
+    "id": "E-011",
+    "category": "pe_section",
+    "summary": "Section .reloc at 0x10007000: vsize=902, rsize=1024, entropy=5.3377",
+    "value": {
+      "name": ".reloc",
+      "virtual_address": "0x10007000",
+      "virtual_size": 902,
+      "raw_size": 1024,
+      "entropy": 5.3377,
+      "characteristics": "0x42000040",
+      "is_rwx": false,
+      "is_anomalous": false
+    },
+    "address": "0x10007000",
+    "source": "pefile"
+  },
+  {
+    "id": "E-012",
+    "category": "pe_export",
+    "summary": "Export ordinal 1 (DllCanUnloadNow) at 0x100021c0",
+    "value": {
+      "ordinal": 1,
+      "name": "DllCanUnloadNow",
+      "address": "0x100021c0"
+    },
+    "address": "0x100021c0",
+    "source": "pefile"
+  },
+  {
+    "id": "E-013",
+    "category": "pe_export",
+    "summary": "Export ordinal 4 (DllGetClassObject) at 0x100021c0",
+    "value": {
+      "ordinal": 4,
+      "name": "DllGetClassObject",
+      "address": "0x100021c0"
+    },
+    "address": "0x100021c0",
+    "source": "pefile"
+  },
+  {
+    "id": "E-014",
+    "category": "pe_export",
+    "summary": "Export ordinal 2 (DllRegisterServer) at 0x100021c0",
+    "value": {
+      "ordinal": 2,
+      "name": "DllRegisterServer",
+      "address": "0x100021c0"
+    },
+    "address": "0x100021c0",
+    "source": "pefile"
+  },
+  {
+    "id": "E-015",
+    "category": "pe_export",
+    "summary": "Export ordinal 3 (DllUnregisterServer) at 0x100021c0",
+    "value": {
+      "ordinal": 3,
+      "name": "DllUnregisterServer",
+      "address": "0x100021c0"
+    },
+    "address": "0x100021c0",
+    "source": "pefile"
+  },
+  {
+    "id": "E-016",
+    "category": "api_sink_xref",
+    "summary": "[Injection & Evasion] Import sink GetProcAddress (0x10005024) called by fcn.1000101a at 0x1000101a",
+    "value": {
+      "sink": "GetProcAddress",
+      "category": "Injection & Evasion",
+      "sink_address": "0x10005024",
+      "caller_name": "fcn.1000101a",
+      "caller_address": "0x1000101a"
+    },
+    "address": "0x1000101a",
+    "source": "rzpipe"
+  },
+  {
+    "id": "E-017",
+    "category": "api_sink_xref",
+    "summary": "[Injection & Evasion] Import sink GetProcAddress (0x10005024) called by fcn.100019ce at 0x100019ce",
+    "value": {
+      "sink": "GetProcAddress",
+      "category": "Injection & Evasion",
+      "sink_address": "0x10005024",
+      "caller_name": "fcn.100019ce",
+      "caller_address": "0x100019ce"
+    },
+    "address": "0x100019ce",
+    "source": "rzpipe"
+  },
+  {
+    "id": "E-018",
+    "category": "api_sink_xref",
+    "summary": "[Injection & Evasion] Import sink GetProcAddress (0x10005024) called by fcn.10001f4a at 0x10001f4a",
+    "value": {
+      "sink": "GetProcAddress",
+      "category": "Injection & Evasion",
+      "sink_address": "0x10005024",
+      "caller_name": "fcn.10001f4a",
+      "caller_address": "0x10001f4a"
+    },
+    "address": "0x10001f4a",
+    "source": "rzpipe"
+  },
+  {
+    "id": "E-019",
+    "category": "api_sink_xref",
+    "summary": "[Injection & Evasion] Import sink GetProcAddress (0x10005024) called by fcn.1000376c at 0x1000376c",
+    "value": {
+      "sink": "GetProcAddress",
+      "category": "Injection & Evasion",
+      "sink_address": "0x10005024",
+      "caller_name": "fcn.1000376c",
+      "caller_address": "0x1000376c"
+    },
+    "address": "0x1000376c",
+    "source": "rzpipe"
+  },
+  {
+    "id": "E-020",
+    "category": "high_signal_string",
+    "summary": "[NTDLL_SYS] String 'NTDLL.DLL' at 0x10005370",
+    "value": "NTDLL.DLL",
+    "address": "0x10005370",
+    "source": "rzpipe"
+  },
+  {
+    "id": "E-021",
+    "category": "high_signal_string",
+    "summary": "[LNK_SPREAD] String '.LNK' at 0x10005384",
+    "value": ".LNK",
+    "address": "0x10005384",
+    "source": "rzpipe"
+  },
+  {
+    "id": "E-022",
+    "category": "high_signal_string",
+    "summary": "[NTDLL_SYS] String 'KERNEL32.DLL' at 0x100053b8",
+    "value": "KERNEL32.DLL",
+    "address": "0x100053b8",
+    "source": "rzpipe"
+  },
+  {
+    "id": "E-023",
+    "category": "high_signal_string",
+    "summary": "[LNK_SPREAD] String 'Copy of Shortcut to.lnk' at 0x1000558c",
+    "value": "Copy of Shortcut to.lnk",
+    "address": "0x1000558c",
+    "source": "rzpipe"
+  },
+  {
+    "id": "E-024",
+    "category": "high_signal_string",
+    "summary": "[NTDLL_SYS] String 'KERNEL32.dll' at 0x10005a44",
+    "value": "KERNEL32.dll",
+    "address": "0x10005a44",
+    "source": "rzpipe"
+  },
+  {
+    "id": "E-025",
+    "category": "disassembled_caller",
+    "summary": "Caller fcn.1000376c at 0x1000376c references sinks=['GetProcAddress'] strings=[]",
+    "value": {
+      "name": "fcn.1000376c",
+      "address": "0x1000376c",
+      "line_count": 28
+    },
+    "address": "0x1000376c",
+    "source": "rzpipe"
+  },
+  {
+    "id": "E-026",
+    "category": "disassembled_caller",
+    "summary": "Caller fcn.10001f4a at 0x10001f4a references sinks=['GetProcAddress'] strings=[]",
+    "value": {
+      "name": "fcn.10001f4a",
+      "address": "0x10001f4a",
+      "line_count": 50
+    },
+    "address": "0x10001f4a",
+    "source": "rzpipe"
+  },
+  {
+    "id": "E-027",
+    "category": "disassembled_caller",
+    "summary": "Caller fcn.100019ce at 0x100019ce references sinks=['GetProcAddress'] strings=[]",
+    "value": {
+      "name": "fcn.100019ce",
+      "address": "0x100019ce",
+      "line_count": 50
+    },
+    "address": "0x100019ce",
+    "source": "rzpipe"
+  },
+  {
+    "id": "E-028",
+    "category": "disassembled_caller",
+    "summary": "Caller fcn.1000101a at 0x1000101a references sinks=['GetProcAddress'] strings=[]",
+    "value": {
+      "name": "fcn.1000101a",
+      "address": "0x1000101a",
+      "line_count": 50
+    },
+    "address": "0x1000101a",
+    "source": "rzpipe"
+  },
+  {
+    "id": "E-029",
+    "category": "disassembled_caller",
+    "summary": "Caller fcn.10002631 at 0x10002631 references sinks=[] strings=['Copy of Shortcut to.lnk']",
+    "value": {
+      "name": "fcn.10002631",
+      "address": "0x10002631",
+      "line_count": 50
+    },
+    "address": "0x10002631",
+    "source": "rzpipe"
+  },
+  {
+    "id": "E-030",
+    "category": "disassembled_caller",
+    "summary": "Caller fcn.1000167d at 0x1000167d references sinks=[] strings=['.LNK']",
+    "value": {
+      "name": "fcn.1000167d",
+      "address": "0x1000167d",
+      "line_count": 50
+    },
+    "address": "0x1000167d",
+    "source": "rzpipe"
+  }
+]

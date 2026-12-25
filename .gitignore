@@ -1,0 +1,13 @@
+quarantine/
+.env
+__pycache__/
+*.py[cod]
+*.zip
+*.7z
+*.exe
+*.dll
+*.sys
+.pytest_cache/
+*.egg-info/
+build/
+dist/

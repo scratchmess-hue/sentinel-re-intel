@@ -1,0 +1,145 @@
+{
+  "type": "bundle",
+  "id": "bundle--391e702b-a66c-4b7d-a926-9baaa6b82c9d",
+  "objects": [
+    {
+      "type": "malware",
+      "spec_version": "2.1",
+      "id": "malware--d528b515-8dc2-4fce-87bb-c19e965bfe67",
+      "created": "2026-12-25T10:35:42.000Z",
+      "modified": "2026-12-25T10:35:42.000Z",
+      "name": "Stuxnet (0e21f8580912)",
+      "is_family": false,
+      "malware_types": [
+        "worm",
+        "rootkit",
+        "dropper"
+      ],
+      "description": "Static PE analysis of stux3.dll (PE32 (DLL), SHA-256 0e21f85809123aacf5fb0cf20e628cb02b14d2536298237f98a501d5fd16b373)."
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--216bda2b-e5a0-40f4-b5ae-ede30dcf340c",
+      "name": "stux3.dll",
+      "size": 25720,
+      "hashes": {
+        "SHA-256": "0e21f85809123aacf5fb0cf20e628cb02b14d2536298237f98a501d5fd16b373",
+        "SHA-1": "fed3575c7840f916f11197d9df11f6822041c74d",
+        "MD5": "22154b113327f1c3a399d4cb19610a6f"
+      }
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d9e9dcea-5d14-4722-a17d-79a19d0fabf2",
+      "created": "2026-12-25T10:35:42.000Z",
+      "modified": "2026-12-25T10:35:42.000Z",
+      "name": "SHA-256 indicator for stux3.dll",
+      "pattern": "[file:hashes.'SHA-256' = '0e21f85809123aacf5fb0cf20e628cb02b14d2536298237f98a501d5fd16b373']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-25T10:35:42.000Z",
+      "indicator_types": [
+        "malicious-activity"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d7444e23-fc6d-4425-acb8-8915a632e8bd",
+      "created": "2026-12-25T10:35:42.000Z",
+      "modified": "2026-12-25T10:35:42.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--d9e9dcea-5d14-4722-a17d-79a19d0fabf2",
+      "target_ref": "malware--d528b515-8dc2-4fce-87bb-c19e965bfe67"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9ac7cd39-30b9-4f07-bcb2-ed0c8a071962",
+      "created": "2026-12-25T10:35:42.000Z",
+      "modified": "2026-12-25T10:35:42.000Z",
+      "relationship_type": "related-to",
+      "source_ref": "malware--d528b515-8dc2-4fce-87bb-c19e965bfe67",
+      "target_ref": "file--216bda2b-e5a0-40f4-b5ae-ede30dcf340c"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--5d82cfa0-ea5b-4b31-9d94-1620523d8473",
+      "created": "2026-12-25T10:35:42.000Z",
+      "modified": "2026-12-25T10:35:42.000Z",
+      "name": "T1566.001: str",
+      "description": "Contains embedded PE32 DLL payload for injection",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001",
+          "url": "https://attack.mitre.org/techniques/T1566/001/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--96b73e6c-bdec-40d1-b0b3-131153539536",
+      "created": "2026-12-25T10:35:42.000Z",
+      "modified": "2026-12-25T10:35:42.000Z",
+      "relationship_type": "uses",
+      "source_ref": "malware--d528b515-8dc2-4fce-87bb-c19e965bfe67",
+      "target_ref": "attack-pattern--5d82cfa0-ea5b-4b31-9d94-1620523d8473"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--44730c73-b26b-44f4-bbdd-e9a096cea80c",
+      "created": "2026-12-25T10:35:42.000Z",
+      "modified": "2026-12-25T10:35:42.000Z",
+      "name": "T1055.003: str",
+      "description": "Uses import redirection for stealthy code loading",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1055.003",
+          "url": "https://attack.mitre.org/techniques/T1055/003/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--42bdfc53-17ba-407a-8302-37c199dcf399",
+      "created": "2026-12-25T10:35:42.000Z",
+      "modified": "2026-12-25T10:35:42.000Z",
+      "relationship_type": "uses",
+      "source_ref": "malware--d528b515-8dc2-4fce-87bb-c19e965bfe67",
+      "target_ref": "attack-pattern--44730c73-b26b-44f4-bbdd-e9a096cea80c"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--4b3866f1-3814-4103-80a7-788fd54a0988",
+      "created": "2026-12-25T10:35:42.000Z",
+      "modified": "2026-12-25T10:35:42.000Z",
+      "name": "T1218.004: str",
+      "description": "Binds to NTDLL for native API access",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1218.004",
+          "url": "https://attack.mitre.org/techniques/T1218/004/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2f6021b2-722a-46f9-8b35-1d2463d51df5",
+      "created": "2026-12-25T10:35:42.000Z",
+      "modified": "2026-12-25T10:35:42.000Z",
+      "relationship_type": "uses",
+      "source_ref": "malware--d528b515-8dc2-4fce-87bb-c19e965bfe67",
+      "target_ref": "attack-pattern--4b3866f1-3814-4103-80a7-788fd54a0988"
+    }
+  ]
+}
